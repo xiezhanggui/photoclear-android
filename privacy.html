@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Twra Cleaner</title>
+  <style>
+    :root {
+      --bg: #090B12;
+      --card: #121622;
+      --border: rgba(255, 255, 255, 0.10);
+      --text: #F2F5FC;
+      --muted: #9BA5BC;
+      --accent: #228BFF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 18px 60px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.72;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 24px;
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .brand {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+    .lang-btn {
+      background: rgba(34, 139, 255, 0.15);
+      color: #6DB3FF;
+      border: 1px solid rgba(34, 139, 255, 0.35);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    .updated { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+    h2 { margin: 24px 0 8px; font-size: 17px; color: #FFFFFF; }
+    p, li { color: #CFD6E6; font-size: 14.5px; }
+    ul { padding-left: 20px; }
+    a { color: #6DB3FF; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">Twra Cleaner</div>
+      <button class="lang-btn" id="toggleLang" onclick="toggleLanguage()">中文 / EN</button>
+    </div>
+
+    <div id="content-en">
+      <h1>Privacy Policy</h1>
+      <div class="updated">Last Updated: December 31, 2026</div>
+
+      <p>Twra Cleaner ("we", "our", or "the App") respects your privacy and is committed to protecting your personal data. This Privacy Policy explains how Twra Cleaner handles your information when you use our Android application.</p>
+
+      <h2>1. 100% On-Device Photo &amp; Video Processing</h2>
+      <p>All photo browsing, duplicate/similar photo detection, blurry photo analysis, screenshot/live-photo classification, and photo/video compression are executed <strong>locally on your Android device</strong>. Your photos, videos, and media metadata are <strong>never uploaded</strong> to our servers or shared with any third party.</p>
+
+      <h2>2. Permissions We Request &amp; Why</h2>
+      <ul>
+        <li><strong>Photos &amp; Videos (READ_MEDIA_IMAGES, READ_MEDIA_VIDEO, READ_EXTERNAL_STORAGE):</strong> Required for core functionality — scanning your local gallery to find duplicates, blurry shots, screenshots, and large videos, and saving compressed copies to your gallery.</li>
+        <li><strong>App List &amp; Usage Access (QUERY_ALL_PACKAGES, PACKAGE_USAGE_STATS, REQUEST_DELETE_PACKAGES):</strong> Optional feature used solely in the App Cleaner tab to calculate installed app storage size and unused duration locally on your device, and to launch the standard Android system uninstaller upon your explicit confirmation. No installed app list or usage history is uploaded.</li>
+        <li><strong>Internet &amp; Billing (INTERNET, BILLING, AD_ID):</strong> Used for optional Google Sign-In, user feedback submission, Google Play subscription verification, Firebase Analytics, and Google AdMob advertising.</li>
+      </ul>
+
+      <h2>3. Safe Deletion &amp; System Trash</h2>
+      <p>Whenever you delete photos or videos, Twra Cleaner uses Android's official MediaStore system confirmation dialog. On Android 11 and above, deleted items are moved to your device's system Trash (recoverable for 30 days) unless you explicitly confirm permanent removal.</p>
+
+      <h2>4. Third-Party Services (Ads, Analytics &amp; Subscriptions)</h2>
+      <ul>
+        <li><strong>Google Play Billing:</strong> Subscription purchases, renewals, and restorations are processed directly by Google Play. We do not collect or store your payment card details.</li>
+        <li><strong>Google AdMob &amp; UMP Consent:</strong> Free users may see ads served by Google AdMob. AdMob may collect device identifiers (such as Advertising ID) and ad interaction data in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. For users in the EEA, UK, and Switzerland, we request consent via Google's User Messaging Platform (UMP) and provide an in-app "Ad Privacy Options" setting to update or withdraw consent at any time. Pro subscribers experience zero ads.</li>
+        <li><strong>Google Firebase Analytics:</strong> Used to collect anonymized app usage events and stability metrics to improve performance and user experience.</li>
+      </ul>
+
+      <h2>5. Account Sign-In &amp; Feedback</h2>
+      <p>Signing in with Google is optional. If you sign in, we store only your basic account profile (user ID, display name, and email) to sync membership state and support feedback submissions. When you submit feedback, only the text you enter is transmitted to our support endpoint.</p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>Twra Cleaner is not directed to children under the age of 13 (or the minimum legal age in your jurisdiction), and we do not knowingly collect personal information from children.</p>
+
+      <h2>7. Changes &amp; Contact Us</h2>
+      <p>We may update this Privacy Policy periodically. Any updates will be posted on this page with an updated effective date. If you have questions or requests regarding your data, please reach out via the in-app <strong>Settings → Feedback</strong> option.</p>
+    </div>
+
+    <div id="content-zh" class="hidden">
+      <h1>隐私政策</h1>
+      <div class="updated">最后更新日期：2026 年 12 月 31 日</div>
+
+      <p>Twra Cleaner（以下简称“本应用”或“我们”）高度重视并致力于保护你的个人隐私。本隐私政策说明你在安卓设备上使用本应用时，我们如何处理与保护你的信息。</p>
+
+      <h2>一、100% 手机本地离线处理</h2>
+      <p>本应用的相册浏览、相似与重复照片识别、模糊废片检测、截图/实况分类以及图片与视频压缩，<strong>全部在你的手机本地完成计算</strong>。我们<strong>绝不会将你的任何照片、视频或相册元数据上传至服务器</strong>，也不会向任何第三方出售或共享你的媒体内容。</p>
+
+      <h2>二、权限使用说明</h2>
+      <ul>
+        <li><strong>照片与视频权限（READ_MEDIA_IMAGES、READ_MEDIA_VIDEO、READ_EXTERNAL_STORAGE）：</strong>本应用核心功能必需权限，用于在本地扫描相册以发现相似照、模糊照与大视频，并将压缩后的文件保存回相册。</li>
+        <li><strong>应用信息与使用情况访问权限（QUERY_ALL_PACKAGES、PACKAGE_USAGE_STATS、REQUEST_DELETE_PACKAGES）：</strong>仅用于“应用清理”板块在本地统计第三方应用占用空间与闲置时长，并在你手动确认后调起安卓系统卸载弹窗；应用列表和使用记录绝不上传服务器。</li>
+        <li><strong>网络、订阅与广告权限（INTERNET、BILLING、AD_ID）：</strong>用于可选的 Google 登录、意见反馈提交、Google Play 订阅校验、Firebase 匿名统计以及 Google AdMob 广告展示。</li>
+      </ul>
+
+      <h2>三、安全删除与系统回收站</h2>
+      <p>执行任何删除操作前，本应用均会调起 Android 官方系统删除确认弹窗。在 Android 11 及以上设备中，删除的文件默认移入系统回收站并保留 30 天，方便随时反悔恢复。</p>
+
+      <h2>四、第三方服务（广告、统计与订阅）</h2>
+      <ul>
+        <li><strong>Google Play 结算：</strong>所有订阅支付、续费与恢复购买均由 Google Play 官方处理，本应用不收集或保存任何银行卡与支付密码信息。</li>
+        <li><strong>Google AdMob 与 UMP 隐私授权：</strong>免费版用户会看到由 Google AdMob 提供的广告，AdMob 可能依据 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a> 使用设备广告标识符（AD_ID）。针对欧盟（EEA）、英国及瑞士用户，我们通过 Google 官方 UMP 弹窗征得授权，并在应用内“设置 → 广告隐私设置”中提供随时修改或撤回授权的入口。Pro 会员全程免广告。</li>
+        <li><strong>Google Firebase Analytics：</strong>仅用于采集匿名化功能使用事件与崩溃稳定性指标，帮助持续优化产品体验。</li>
+      </ul>
+
+      <h2>五、账号登录与意见反馈</h2>
+      <p>Google 登录为可选项。登录时仅保存你的基础账号资料（用户标识、昵称与邮箱）用于身份识别与服务支持；提交意见反馈时，仅发送你主动填写的反馈内容。</p>
+
+      <h2>六、未成年人保护</h2>
+      <p>本应用不面向 13 周岁以下（或当地法律规定的最低年龄）儿童，我们不会有意收集未成年人的个人信息。</p>
+
+      <h2>七、政策更新与联系我们</h2>
+      <p>我们可能适时更新本隐私政策，更新后的版本将在本页面发布并注明更新日期。如你有任何隐私疑问或建议，请通过应用内 <strong>设置 → 意见反馈</strong> 联系我们。</p>
+    </div>
+  </div>
+
+  <script>
+    let currentLang = (navigator.language || 'en').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+    function renderLang() {
+      document.getElementById('content-en').classList.toggle('hidden', currentLang !== 'en');
+      document.getElementById('content-zh').classList.toggle('hidden', currentLang !== 'zh');
+      document.getElementById('toggleLang').textContent = currentLang === 'en' ? '切换中文' : 'English';
+      document.title = currentLang === 'en' ? 'Privacy Policy — Twra Cleaner' : '隐私政策 — Twra Cleaner';
+    }
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'zh' : 'en';
+      renderLang();
+    }
+    renderLang();
+  </script>
+</body>
+</html>
